@@ -203,6 +203,21 @@ describe('PublicationItem Component', () => {
     expect(screen.getByText('講演・口頭発表等 / ポスター')).toBeInTheDocument();
   });
 
+  test.each(['en', 'ja'] as const)('shows pages next to the journal name (%s)', (language) => {
+    const publication = createPublication({ ...mockPublication, id: 9, pages: 'pp. 127–128' }, 8);
+
+    renderWithProviders(<PublicationItem publication={publication} language={language} />);
+
+    expect(screen.getByText('ISOM21')).toHaveTextContent('ISOM21|pp. 127–128');
+  });
+
+  test('shows only the journal name when pages are unknown', () => {
+    renderWithProviders(<PublicationItem publication={mockPublication} language="en" />);
+
+    expect(screen.queryByTestId('publication-pages')).not.toBeInTheDocument();
+    expect(screen.getByText('ISOM21').textContent).toBe('ISOM21');
+  });
+
   test('renders DOI URLs without duplicating the doi.org prefix', () => {
     const publicationWithDoiUrl = createPublication({
       ...mockPublication,

@@ -188,8 +188,12 @@ function PublicationItem({ publication, language, index = 1 }: PublicationItemPr
         ))}
       </div>
       
-      {/* 三行目: ジャーナル名 */}
-      <div className={classes.journal}>{viewModel.journal}</div>
+      {/* 三行目: ジャーナル名、頁 */}
+      <div className={classes.journal}>
+        {viewModel.journal}
+        {viewModel.journal && viewModel.pages && <span className={classes.separator}>|</span>}
+        {viewModel.pages && <span data-testid="publication-pages">{viewModel.pages}</span>}
+      </div>
       
       {/* 四行目: 開始日、終了日、場所 */}
       {(publication.startDate || publication.site) && (

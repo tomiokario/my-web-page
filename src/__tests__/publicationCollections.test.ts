@@ -5,6 +5,7 @@ import {
 } from "../utils/publicationCollections";
 import { PUBLICATION_TYPE_ORDER, TYPE_LABELS } from "../utils/publicationLabels";
 import { createPublication } from "../test-utils/factories/publicationFactory";
+import publicationsData from "../data/publications.json";
 
 describe("publicationCollections", () => {
   it("raw publication data を表示用 Publication に正規化する", () => {
@@ -84,6 +85,13 @@ describe("publicationCollections", () => {
     expect(PUBLICATION_TYPE_ORDER).toEqual(
       expect.arrayContaining(Object.keys(TYPE_LABELS))
     );
+  });
+
+  it("公開データに出てくる種類には、日本語と英語の名前と並び順がある", () => {
+    const types = Array.from(new Set(publicationsData.map((publication) => publication.type)));
+
+    expect(types.filter((type) => !TYPE_LABELS[type]?.ja || !TYPE_LABELS[type]?.en)).toEqual([]);
+    expect(types.filter((type) => !PUBLICATION_TYPE_ORDER.includes(type))).toEqual([]);
   });
 
   it("有効な presentation subtype を unknown 扱いせず種類順で並べる", () => {

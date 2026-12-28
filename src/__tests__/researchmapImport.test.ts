@@ -472,6 +472,39 @@ describe("researchmapImport", () => {
     expect(fs.existsSync(webJsonFilePath)).toBe(false);
   });
 
+  test("researchmap に欄が無い枚数は、取り込んでも master の値を残す", () => {
+    const paperWithPageCount = {
+      ...existingMasterRecord,
+      fields: { ...existingMasterRecord.fields, bibliographic: { number: "S5-2", pageCount: 2 } },
+    };
+    fs.writeFileSync(masterJsonFilePath, `${JSON.stringify([paperWithPageCount], null, 2)}\n`, "utf8");
+
+    writeJsonl([
+      {
+        insert: { type: "published_papers", id: "53373093", user_id: "R000104649" },
+        merge: {
+          paper_title: { en: "Alpha Paper" },
+          publication_name: { en: "Journal A" },
+          publication_date: "2024-01-01",
+          identifiers: { doi: ["10.1000/alpha"] },
+          number: "S5-2",
+        },
+      },
+    ]);
+
+    const report = importPublicationMasterFromResearchmap(
+      inputFilePath,
+      { masterJsonFilePath, webJsonFilePath },
+      { archiveDirPath: archiveDir }
+    );
+
+    expect(report.summary.matched).toBe(1);
+    const updatedMaster = JSON.parse(fs.readFileSync(masterJsonFilePath, "utf8"));
+    expect(updatedMaster[0].fields.bibliographic).toEqual({ number: "S5-2", pageCount: 2 });
+    const updatedWeb = JSON.parse(fs.readFileSync(webJsonFilePath, "utf8"));
+    expect(updatedWeb[0].pages).toBe("2 pages");
+  });
+
   test("JSONL に存在する空値は明示削除として master と publications.json に反映する", () => {
     writeJsonl([
       {

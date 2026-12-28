@@ -112,6 +112,8 @@ function mergePublicationFields(
         importedFields.bibliographic?.endPage,
         existingFields.bibliographic?.endPage
       ),
+      // researchmap に枚数の欄は無いので、取り込みでは常に master の値を残す
+      pageCount: existingFields.bibliographic?.pageCount,
     }),
     location: mergeLocalizedText(
       presence,

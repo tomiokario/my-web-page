@@ -1,5 +1,10 @@
 import { Publication } from "../types";
-import { PublicationLink, PublicationMasterFields, PublicationMasterRecord } from "../types/publicationMaster";
+import {
+  PublicationBibliographic,
+  PublicationLink,
+  PublicationMasterFields,
+  PublicationMasterRecord,
+} from "../types/publicationMaster";
 import {
   getLocalizedTextValue,
   getPublicationDate,
@@ -48,7 +53,27 @@ function mapMasterRecordToPublication(record: PublicationMasterRecord, index: nu
     others: formatAdditionalSeeAlsoEntries(fields.links, primaryWebLink?.url, doi),
     site,
     journalConference,
+    pages: buildPagesText(fields.bibliographic),
   };
+}
+
+// 開始ページの欄には、頁番号ではなく講演番号（8p-N205-01 など）が入っていることがある
+const PAGE_NUMBER_PATTERN = /^[A-Za-z]?\d+$/;
+
+function buildPagesText(bibliographic: PublicationBibliographic | undefined): string | undefined {
+  const { startPage = "", endPage = "", pageCount } = bibliographic || {};
+
+  if (PAGE_NUMBER_PATTERN.test(startPage)) {
+    return PAGE_NUMBER_PATTERN.test(endPage) && endPage !== startPage
+      ? `pp. ${startPage}–${endPage}`
+      : `p. ${startPage}`;
+  }
+
+  if (pageCount) {
+    return pageCount === 1 ? "1 page" : `${pageCount} pages`;
+  }
+
+  return undefined;
 }
 
 function deriveWebDate(fields: PublicationMasterFields): {

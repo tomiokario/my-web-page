@@ -424,6 +424,7 @@ function optionalBibliographic(
     number: optionalString(bibliographic.number, `${sourceLabel}.number`),
     startPage: optionalString(bibliographic.startPage, `${sourceLabel}.startPage`),
     endPage: optionalString(bibliographic.endPage, `${sourceLabel}.endPage`),
+    pageCount: optionalPositiveInteger(bibliographic.pageCount, `${sourceLabel}.pageCount`),
   });
 }
 
@@ -473,6 +474,16 @@ function optionalString(value: unknown, sourceLabel: string): string | undefined
 
   const normalized = value.trim();
   return normalized || undefined;
+}
+
+function optionalPositiveInteger(value: unknown, sourceLabel: string): number | undefined {
+  if (value === undefined || value === null) {
+    return undefined;
+  }
+  if (typeof value !== "number" || !Number.isInteger(value) || value < 1) {
+    throw new Error(`${sourceLabel} は 1 以上の整数である必要があります`);
+  }
+  return value;
 }
 
 function optionalBoolean(value: unknown, sourceLabel: string): boolean | undefined {

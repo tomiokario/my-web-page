@@ -61,7 +61,7 @@
       "researchmap": {
         "recordId": "53373064",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "b50ba3fe2421bae0b9626a0d3262648e2279ed419c3bf6cbb43a51043607381e"
       }
     }
@@ -134,7 +134,7 @@
       "researchmap": {
         "recordId": "53373065",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "579317f887e4432ea0cf9adc71b8ff87902d8be52d6740717725f4adff7dbc2e"
       }
     }
@@ -199,7 +199,7 @@
       "researchmap": {
         "recordId": "53373066",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "b5882fcbf444fb345da825bf24db203944df0b1e8cce2776e9e97cb71f281205"
       }
     }
@@ -266,7 +266,7 @@
       "researchmap": {
         "recordId": "53373067",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "4e4db9f8d8d0d0b818b7c25ef27dc46d5791d63777f00eebfa1bfd61e40f1987"
       }
     }
@@ -311,7 +311,8 @@
         }
       ],
       "bibliographic": {
-        "number": "ITuPJ_01"
+        "number": "ITuPJ_01",
+        "pageCount": 2
       },
       "location": {
         "en": "Sapporo Convention Center, Sapporo, Hokkaido, Japan"
@@ -334,7 +335,7 @@
       "researchmap": {
         "recordId": "53373068",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "0b547d1175fafcd0fbb0c9f4c1e78e4b46c36db013385de96c28d9efa7cb6be7"
       }
     }
@@ -428,7 +429,8 @@
         }
       ],
       "bibliographic": {
-        "number": "2022-ASD-25-6"
+        "number": "2022-ASD-25-6",
+        "pageCount": 4
       },
       "review": false,
       "invited": false,
@@ -442,7 +444,7 @@
       "researchmap": {
         "recordId": "53375540",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "bc70e4c3ca0ded6411414ab6607088e89a9538f7006a013a19b0c5b5eba7e1f8"
       }
     }
@@ -552,7 +554,7 @@
       "researchmap": {
         "recordId": "53375541",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "c72bfb43ac85a06d4c9d9e23d3c60917b12459bb4cd1e79405945a15af9cf8ac"
       }
     }
@@ -625,7 +627,7 @@
       "researchmap": {
         "recordId": "53373071",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "f614da309430dc9881d09aaff7b1d65bd5b6fa09c54e48f2168f0c271212db8f"
       }
     }
@@ -692,7 +694,7 @@
       "researchmap": {
         "recordId": "53373072",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "77488c527b34df4d6f8cf6bbf5582082908e8d7eeba30fa6bddb8ebe3f778a13"
       }
     }
@@ -751,7 +753,7 @@
       "researchmap": {
         "recordId": "53373073",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "eec58b5d9fcb167cecb41bc272db8a1ae7388b037366c5d0e529597822822730"
       }
     }
@@ -823,7 +825,7 @@
       "researchmap": {
         "recordId": "53373074",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "43c9ce591f64fb0444591fc512357d23ed5e3d5c7e37041ce3c093ce8e12b9c9"
       }
     }
@@ -868,14 +870,14 @@
           "isDownloadable": false
         }
       ],
-      "invited": false,
-      "review": false,
-      "ownerRoles": [
-        "lead"
-      ],
       "location": {
         "ja": "東京工業大学大岡山キャンパス　西9号館1階　コラボレーションルーム, Tokyo, Japan"
       },
+      "review": false,
+      "invited": false,
+      "ownerRoles": [
+        "lead"
+      ],
       "isInternational": false
     },
     "localMeta": {
@@ -886,7 +888,7 @@
       "researchmap": {
         "recordId": "53373075",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "66ec3275011bd4f1bf8f8c5b6ff4bd6f2e97616ae74e61a75288976677cdff96"
       }
     }
@@ -932,14 +934,14 @@
           "isDownloadable": false
         }
       ],
-      "invited": false,
-      "review": false,
-      "ownerRoles": [
-        "lead"
-      ],
       "location": {
         "ja": "東京大学工学部６号館３階セミナー室A・D・B・C, Tokyo, Japan"
       },
+      "review": false,
+      "invited": false,
+      "ownerRoles": [
+        "lead"
+      ],
       "isInternational": false
     },
     "localMeta": {
@@ -950,7 +952,7 @@
       "researchmap": {
         "recordId": "53373076",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "9bbcde91fe4632eb46b40ffdb7f8ee6379bd661b62bc53f184013d013c8c8a71"
       }
     }
@@ -996,15 +998,15 @@
         "startPage": "54",
         "endPage": "54"
       },
+      "location": {
+        "en": "B-con Plaza, Beppu, Oita, Japan"
+      },
       "review": false,
       "invited": false,
       "ownerRoles": [
         "lead"
       ],
-      "isInternational": true,
-      "location": {
-        "en": "B-con Plaza, Beppu, Oita, Japan"
-      }
+      "isInternational": true
     },
     "localMeta": {
       "hasEmptyFields": false,
@@ -1014,7 +1016,7 @@
       "researchmap": {
         "recordId": "53373077",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "056cda00c52dd195a690f30122abb571edb134a88e8e0d1e16b14997cbeab745"
       }
     }
@@ -1081,7 +1083,7 @@
       "researchmap": {
         "recordId": "53373078",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "8d4efd112443be5e122d203f6623680ccee0643bc9f6dff305a98d05c56c497f"
       }
     }
@@ -1154,7 +1156,7 @@
       "researchmap": {
         "recordId": "53373079",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "21e415d8d3e6b5625357a6e3d3c9e7728bb5e2cbdce3c2fadb4579d3e4e0d7f6"
       }
     }
@@ -1209,6 +1211,9 @@
         "startPage": "147",
         "endPage": "151"
       },
+      "description": {
+        "en": "Self-referential holography (SRH) is a purely one-beam holographic data recording geometry based on a volume hologram recorded by self-interference of a spatially phase-modulated light. We have proposed to apply the principle of SRH for a holographic data storage without use of a reference beam, which is named self-referential holographic data storage (SR-HDS). Also, recently, we have found that SRH can be used as a deep neural network hardware by combining it with electronic calculations. In this paper, we mainly introduce the self-referential holographic deep neural network (SR-HDNN) and show proof-of-principle simulation results of 4-class image recognition task."
+      },
       "review": true,
       "invited": true,
       "isInternational": false
@@ -1221,8 +1226,8 @@
       "researchmap": {
         "recordId": "53373080",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
-        "lastPayloadHash": "3e8737e13d74fe381743c68dd384e0d0f40461c6ab28df2f5aaa7b709e57f5fc"
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "63e79444c45924ade97b0eb4419bdf95f6c5968d789297a14368253c276c280d"
       }
     }
   },
@@ -1309,7 +1314,7 @@
       "researchmap": {
         "recordId": "53373081",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "0e9b47578a41489b418005e33836ab11cc3105aa1abd9ba1a18de66e645679ae"
       }
     }
@@ -1379,7 +1384,7 @@
       "researchmap": {
         "recordId": "53373082",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "b0ebbef6ff1b0ce8a1014ca5f5fa9bd26371e561577960620141b67a3a72f4af"
       }
     }
@@ -1430,7 +1435,8 @@
         }
       ],
       "bibliographic": {
-        "number": "ThP-40"
+        "number": "ThP-40",
+        "pageCount": 2
       },
       "description": {
         "en": "We have investigated the contribution of the training pattern at each layer to the overall result of an image recognition task in a self-referential holographic deep neural network (SR-HDNN)."
@@ -1447,7 +1453,7 @@
       "researchmap": {
         "recordId": "53373083",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "4b1b6536552914dea3d67b09a7fb3bca0b0c99879b4edebb98b50c997db98e10"
       }
     }
@@ -1498,7 +1504,8 @@
         }
       ],
       "bibliographic": {
-        "number": "ThP-39"
+        "number": "ThP-39",
+        "pageCount": 2
       },
       "location": {
         "en": "University of Arizona, Tucson, Arizona, USA"
@@ -1521,7 +1528,7 @@
       "researchmap": {
         "recordId": "53373084",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "bfce997756897f44a3bc4ac8d2873734ff548b3c469e720617e5624cab3f3d78"
       }
     }
@@ -1576,8 +1583,8 @@
           "isDownloadable": false
         }
       ],
-      "invited": false,
       "review": false,
+      "invited": false,
       "ownerRoles": [
         "lead"
       ],
@@ -1591,7 +1598,7 @@
       "researchmap": {
         "recordId": "53373085",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "309726f1a477f300c22febf0936d4a42c533c3d69fae9e7c8084013fba91d2eb"
       }
     }
@@ -1659,7 +1666,7 @@
       "researchmap": {
         "recordId": "53373086",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "e6c82b6a3940ae222ae5df23ceb882ccf105191da56656d9e85b403479ca6850"
       }
     }
@@ -1733,7 +1740,7 @@
       "researchmap": {
         "recordId": "53373087",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "6718710dafdf091a2307dbeca001d4c895a5e4474023b3d0a6edc5b511e8acc3"
       }
     }
@@ -1780,7 +1787,7 @@
       "venue": {
         "kind": "publication",
         "name": {
-          "ja": "映情報学技報"
+          "ja": "映情学技報"
         }
       },
       "dates": {
@@ -1811,7 +1818,7 @@
       "researchmap": {
         "recordId": "53373088",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "4100f83925f32364360629851a0232d8e2e346ba7211534386afaa009a192b1b"
       }
     }
@@ -1822,7 +1829,7 @@
       "type": "published_papers",
       "subtype": "international_conference_proceedings",
       "title": {
-        "en": "Numerical simulation of deep reinforcement learning using self- referential holographic deep neural network"
+        "en": "Numerical simulation of deep reinforcement learning using self-referential holographic deep neural network"
       },
       "contributors": [
         {
@@ -1856,7 +1863,8 @@
         }
       ],
       "bibliographic": {
-        "number": "S5-2"
+        "number": "S5-2",
+        "pageCount": 2
       },
       "location": {
         "en": "Ala Moana Hotel, Honolulu, Hawaii, USA"
@@ -1879,8 +1887,8 @@
       "researchmap": {
         "recordId": "53373089",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
-        "lastPayloadHash": "0c05617f31084137d365cacf8f8404290d42bf2378aab5a675c7eb6e133e61db"
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "1b47462ff77b422ce83e26b47272893e6fc604d5d89b81d6abb4e70f3cd9f195"
       }
     }
   },
@@ -1953,7 +1961,7 @@
       "researchmap": {
         "recordId": "53373090",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "cbbafa9807711628ca72bd2a4ce3122c12063851b08e9b5af4e2954cc00ae66c"
       }
     }
@@ -1965,7 +1973,7 @@
       "subtype": "technical_report",
       "title": {
         "ja": "散乱媒質を挿入した光電子融合型深層ニューラルネットワークを用いた画像識別実験",
-        "en": "Experiments on image recognition by optelectronic deep neural network with scattering medium insertion"
+        "en": "Experiments on image recognition by optoelectronic deep neural network with scattering medium insertion"
       },
       "contributors": [
         {
@@ -2014,7 +2022,7 @@
       "venue": {
         "kind": "publication",
         "name": {
-          "ja": "映情報学技報"
+          "ja": "映情学技報"
         }
       },
       "dates": {
@@ -2045,8 +2053,8 @@
       "researchmap": {
         "recordId": "53373091",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
-        "lastPayloadHash": "e19e7bec3a2d54b36f57b3ea8954a280d8e00b5a9d4df729694c07b13d6d91ce"
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "92ab40d720b7c935a8c063df22df2c00c9a45c767e70af666df8a541de8f70ea"
       }
     }
   },
@@ -2118,7 +2126,7 @@
       "researchmap": {
         "recordId": "53373092",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "e4133e1ad4e3788853f975e1c9ffb24d4665e49795fc6919aed6b4a849c3f5cd"
       }
     }
@@ -2198,7 +2206,7 @@
       "researchmap": {
         "recordId": "53373093",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "e4ed41aaa23b60464686d3541669e3a13b2891ccc16cfdfc5cb8c4e6ee5f8b1c"
       }
     }
@@ -2250,11 +2258,11 @@
           "isDownloadable": false
         }
       ],
-      "invited": false,
-      "review": false,
       "location": {
         "ja": "JR博多シティ 大会議室A・B・C・D／小会議室I, Fukuoka, Japan"
       },
+      "review": false,
+      "invited": false,
       "isInternational": false
     },
     "localMeta": {
@@ -2265,7 +2273,7 @@
       "researchmap": {
         "recordId": "53373094",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "c33a399fa495d8a326c9a85faad18d45448b1b3d45a3342c72c8b466cc02a7fc"
       }
     }
@@ -2321,16 +2329,16 @@
       "bibliographic": {
         "startPage": "8p-N205-01"
       },
+      "location": {
+        "ja": "名城大学 天白キャンパス, Nagoya, Aichi, Japan"
+      },
       "description": {
         "ja": "深層学習によるデノイズ機能を内在した自己参照型ホログラフィックメモリにおける効率的な学習方式を提案する．本手法では，データページの一部を用いて行った学習結果を全体に適用することでページサイズに依存しない低コストな学習を実現した．具体的には，16×16ピクセルの学習結果を用いて32×32~128×128のデータページに対してデノイズシミュレーションを実施し，すべてにおいてSNRの向上が確認された．",
         "en": "We propose an efficient training method for self-referential holographic data storage with built-in denoising function. In the proposed approach, the training is performed using only a portion of the data page, and the trained parameters are applied to the entire page, enabling low-cost training independent of page size. Specifically, denoising simulations were conducted on data pages ranging from 32×32 to 128×128 pixels using training results obtained from 16×16 pixel patches. In all cases, an improvement in signal-to-noise ratio (SNR) was observed."
       },
-      "invited": false,
-      "isInternational": false,
       "review": false,
-      "location": {
-        "ja": "名城大学 天白キャンパス, Nagoya, Aichi, Japan"
-      }
+      "invited": false,
+      "isInternational": false
     },
     "localMeta": {
       "hasEmptyFields": true,
@@ -2340,7 +2348,7 @@
       "researchmap": {
         "recordId": "53373095",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "64a93ff4269a8dd711e55e20bad2e3879e55feff7c15fb8dc7638c2a08b92c51"
       }
     }
@@ -2408,7 +2416,7 @@
       "researchmap": {
         "recordId": "53373096",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "4ccfab15047dc224585a7384978690a609ca5d8e6715d2cb0659e8bd03e8e470"
       }
     }
@@ -2473,7 +2481,7 @@
       "researchmap": {
         "recordId": "53373097",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "3b8d16e74a9858b1977402dab9691aaf40018ea8210cbd2f67c558877f4691ea"
       }
     }
@@ -2541,7 +2549,7 @@
       "researchmap": {
         "recordId": "53373098",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "409317abf5fc71839ce2462398d7c4902354427ebdaee5edddd4abae78bbb29c"
       }
     }
@@ -2616,7 +2624,7 @@
       "researchmap": {
         "recordId": "53373099",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "3d6d2016b1489074ad5668ce972e1554f60d2749aede7cd0b36d6785acd59c32"
       }
     }
@@ -2673,12 +2681,12 @@
           "isDownloadable": false
         }
       ],
-      "invited": false,
-      "isInternational": false,
-      "review": false,
       "location": {
         "ja": "一橋大学 一橋講堂, Tokyo, Japan"
-      }
+      },
+      "review": false,
+      "invited": false,
+      "isInternational": false
     },
     "localMeta": {
       "hasEmptyFields": true,
@@ -2688,7 +2696,7 @@
       "researchmap": {
         "recordId": "53373100",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
         "lastPayloadHash": "155646ba70a853a2caabb49c9c11d13e6504677b3b2d82ac6ef93c8d37702cf3"
       }
     }
@@ -2739,8 +2747,8 @@
         }
       },
       "dates": {
-        "published": "2026-02-18",
-        "eventStart": "2026-02-18",
+        "published": "2026-02-19",
+        "eventStart": "2026-02-19",
         "eventEnd": "2026-02-20"
       },
       "links": [
@@ -2771,8 +2779,8 @@
       "researchmap": {
         "recordId": "53373101",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
-        "lastPayloadHash": "fd066506e56569487c18eab11a2868f7a2bd422dd0a5f747a02c03fd7e2c591e"
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "86d6f29d0a60bb1db0bc6bd234be5a8fa6113ac330b11197cac83f12ff51df05"
       }
     }
   },
@@ -2801,7 +2809,7 @@
       "venue": {
         "kind": "publication",
         "name": {
-          "en": "the 8th International Symposium on Neuromorphic AI Hardware"
+          "en": "Program and Abstracts, the 8th International Symposium on Neuromorphic AI Hardware"
         }
       },
       "dates": {
@@ -2812,9 +2820,14 @@
       "links": [
         {
           "url": "https://www.brain.kyutech.ac.jp/~neuro/2025/12/22/the-8th-international-symposium-on-neuromorphic-ai-hardware/",
-          "label": "url"
+          "label": "url",
+          "isDownloadable": false
         }
       ],
+      "bibliographic": {
+        "startPage": "93",
+        "endPage": "93"
+      },
       "location": {
         "en": "Hotel Crown Palais Kokura, Kitakyushu, Fukuoka, Japan"
       },
@@ -2833,8 +2846,8 @@
       "researchmap": {
         "recordId": "53373102",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
-        "lastPayloadHash": "f90ed6e202c70d239c3aac0e02bf88389f4fba604ae8a654ec1646e338fb327e"
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "e97dda96e29b5a8e5807ebb8f58708eb792a8ed7c5c227d2044d9e17d7b48c14"
       }
     }
   },
@@ -2862,12 +2875,6 @@
         {
           "role": "author",
           "name": {
-            "en": "Taichi Takatsu"
-          }
-        },
-        {
-          "role": "author",
-          "name": {
             "en": "Masanori Takabayashi"
           }
         }
@@ -2875,7 +2882,7 @@
       "venue": {
         "kind": "publication",
         "name": {
-          "en": "the 8th International Symposium on Neuromorphic AI Hardware"
+          "en": "Program and Abstracts, the 8th International Symposium on Neuromorphic AI Hardware"
         }
       },
       "dates": {
@@ -2890,6 +2897,10 @@
           "isDownloadable": false
         }
       ],
+      "bibliographic": {
+        "startPage": "92",
+        "endPage": "92"
+      },
       "location": {
         "en": "Hotel Crown Palais Kokura, Kitakyushu, Fukuoka, Japan"
       },
@@ -2905,8 +2916,721 @@
       "researchmap": {
         "recordId": "53373103",
         "userId": "R000104649",
-        "lastImportedAt": "2026-04-27T03:44:26.540Z",
-        "lastPayloadHash": "c0b3a6ff1491bee1e5ec06db64793a98afce58fdbbae5de1869fbfb13a8f55a4"
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "099c33e6a9080addc57d22824e84224692aec21234bae8b74caad069cf606ded"
+      }
+    }
+  },
+  {
+    "id": "pub-2026-numerical-simulations-of-complex-image-recognition-with-self-referential-holographic-deep-neural-network",
+    "fields": {
+      "type": "published_papers",
+      "subtype": "international_conference_proceedings",
+      "title": {
+        "en": "Numerical Simulations of Complex Image Recognition with Self-Referential Holographic Deep Neural Network"
+      },
+      "contributors": [
+        {
+          "role": "author",
+          "name": {
+            "en": "Shoichi Sakai"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "en": "Rio Tomioka"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "en": "Masanori Takabayashi"
+          }
+        }
+      ],
+      "venue": {
+        "kind": "publication",
+        "name": {
+          "en": "IWH2026"
+        }
+      },
+      "dates": {
+        "published": "2026-11-04",
+        "eventStart": "2026-11-04",
+        "eventEnd": "2026-11-06"
+      },
+      "links": [
+        {
+          "url": "https://www.i-w-holography.org/app/download/11355311852/IWH2026_Technical%20Program_ver.5.0.pdf",
+          "label": "url"
+        }
+      ],
+      "bibliographic": {
+        "number": "Po-5",
+        "pageCount": 2
+      },
+      "location": {
+        "en": "Courtyard by Marriott Bali Nusa Dua Resort, Bali, Indonesia"
+      },
+      "review": true,
+      "invited": false,
+      "isInternational": true
+    },
+    "localMeta": {
+      "hasEmptyFields": false,
+      "notes": ""
+    },
+    "sync": {
+      "researchmap": {
+        "recordId": "55762574",
+        "userId": "R000104649",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "65103dc7e82f73eda197e31708f4b370e73bfa6ed86aa9f9776cffb76b9b5f88"
+      }
+    }
+  },
+  {
+    "id": "pub-2026-numerical-simulations-of-interface-design-using-classifier-weights-for-optoelectronic-spatial-light-modulation-based-deep-neural-networks",
+    "fields": {
+      "type": "published_papers",
+      "subtype": "international_conference_proceedings",
+      "title": {
+        "en": "Numerical Simulations of Interface Design Using Classifier Weights for Optoelectronic Spatial Light Modulation-Based Deep Neural Networks"
+      },
+      "contributors": [
+        {
+          "role": "author",
+          "name": {
+            "en": "Rio Tomioka"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "en": "Masanori Takabayashi"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "en": "Masatoshi Bunsen"
+          }
+        }
+      ],
+      "venue": {
+        "kind": "publication",
+        "name": {
+          "en": "IWH2026"
+        }
+      },
+      "dates": {
+        "published": "2026-11-04",
+        "eventStart": "2026-11-04",
+        "eventEnd": "2026-11-06"
+      },
+      "links": [
+        {
+          "url": "https://www.i-w-holography.org/app/download/11355311852/IWH2026_Technical%20Program_ver.5.0.pdf",
+          "label": "url",
+          "isDownloadable": false
+        }
+      ],
+      "bibliographic": {
+        "number": "Po-7",
+        "pageCount": 2
+      },
+      "location": {
+        "en": "Courtyard by Marriott Bali Nusa Dua Resort, Bali, Indonesia"
+      },
+      "review": true,
+      "invited": false,
+      "ownerRoles": [
+        "lead"
+      ],
+      "isInternational": true
+    },
+    "localMeta": {
+      "hasEmptyFields": false,
+      "notes": ""
+    },
+    "sync": {
+      "researchmap": {
+        "recordId": "55762552",
+        "userId": "R000104649",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "1560a1f2a8efe1858745759ffb09fd86533aa92ee260d22bf5ffd3588a57709f"
+      }
+    }
+  },
+  {
+    "id": "pub-2026-in-situ-training-of-multilayer-spatial-domain-optoelectronic-deep-neural-networks-using-cluster-wise-simultaneous-perturbation-stochastic-approximation",
+    "fields": {
+      "type": "published_papers",
+      "subtype": "international_conference_proceedings",
+      "title": {
+        "en": "In-situ Training of Multilayer Spatial Domain Optoelectronic Deep Neural Networks Using Cluster-wise Simultaneous Perturbation Stochastic Approximation"
+      },
+      "contributors": [
+        {
+          "role": "author",
+          "name": {
+            "en": "Takumi Hashiguchi"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "en": "Rio Tomioka"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "en": "Masanori Takabayashi"
+          }
+        }
+      ],
+      "venue": {
+        "kind": "publication",
+        "name": {
+          "en": "ISOM2026"
+        }
+      },
+      "dates": {
+        "published": "2026-10-25",
+        "eventStart": "2026-10-25",
+        "eventEnd": "2026-10-28"
+      },
+      "links": [
+        {
+          "url": "https://isom.jp/tech_pro_tu2026.pdf",
+          "label": "url"
+        }
+      ],
+      "bibliographic": {
+        "number": "Tu-E-35",
+        "startPage": "125",
+        "endPage": "126"
+      },
+      "location": {
+        "en": "Hamamatsu, Japan"
+      },
+      "description": {
+        "en": "We propose a multilayer in-situ training framework for spatial domain OE-DNNs using alternating c-SPSA optimization of two training patterns. Experiments on MNIST four-class classification achieved 85.0% accuracy with stable convergence. Numerical simulations reached 96.3%, outperforming a single-layer model, demonstrating the feasibility and effectiveness of multilayer optical training."
+      },
+      "review": true,
+      "invited": false,
+      "isInternational": true
+    },
+    "localMeta": {
+      "hasEmptyFields": false,
+      "notes": ""
+    },
+    "sync": {
+      "researchmap": {
+        "recordId": "55762551",
+        "userId": "R000104649",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "2f9a3c22189d21b60d764fecbb6cf869046d62674781b99fc279ea6192ddef4d"
+      }
+    }
+  },
+  {
+    "id": "pub-2026-reducing-inter-region-crosstalk-in-multi-task-parallel-image-recognition-with-self-referential-holographic-deep-neural-network",
+    "fields": {
+      "type": "published_papers",
+      "subtype": "international_conference_proceedings",
+      "title": {
+        "en": "Reducing Inter-Region Crosstalk in Multi-Task Parallel Image Recognition with Self-Referential Holographic Deep Neural Network"
+      },
+      "contributors": [
+        {
+          "role": "author",
+          "name": {
+            "en": "Shoichi Sakai"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "en": "Rio Tomioka"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "en": "Masanori Takabayashi"
+          }
+        }
+      ],
+      "venue": {
+        "kind": "publication",
+        "name": {
+          "en": "ISOM2026"
+        }
+      },
+      "dates": {
+        "published": "2026-10-25",
+        "eventStart": "2026-10-25",
+        "eventEnd": "2026-10-28"
+      },
+      "links": [
+        {
+          "url": "https://isom.jp/tech_pro_tu2026.pdf",
+          "label": "url"
+        }
+      ],
+      "bibliographic": {
+        "number": "Tu-E-34",
+        "startPage": "123",
+        "endPage": "124"
+      },
+      "location": {
+        "en": "Hamamatsu, Japan"
+      },
+      "description": {
+        "en": "We propose an inter-region intensity suppression method for SR-HDNN to reduce crosstalk in multi-task parallel image recognition. Combined with the linear phase and simultaneous training methods, we performed parallel recognition of MNIST and Fashion-MNIST images in a 2×2 layout. As a result, we achieved recognition accuracy comparable to single-task implementations."
+      },
+      "review": true,
+      "invited": false,
+      "isInternational": true
+    },
+    "localMeta": {
+      "hasEmptyFields": false,
+      "notes": ""
+    },
+    "sync": {
+      "researchmap": {
+        "recordId": "55762550",
+        "userId": "R000104649",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "81185ab8ef7a1c8146960143bd23f6711880987c53e53fde404f3dcdec0fc053"
+      }
+    }
+  },
+  {
+    "id": "pub-2026-removal-of-cloud-like-noise-in-unstructured-phase-distributions-reconstructed-with-the-transport-of-intensity-equation-via-variational-autoencoder",
+    "fields": {
+      "type": "published_papers",
+      "subtype": "international_conference_proceedings",
+      "title": {
+        "en": "Removal of Cloud-Like Noise in Unstructured Phase Distributions Reconstructed with the Transport of Intensity Equation via Variational Autoencoder"
+      },
+      "contributors": [
+        {
+          "role": "author",
+          "name": {
+            "en": "Kota Nakahara"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "en": "Rio Tomioka"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "en": "Masatoshi Bunsen"
+          }
+        }
+      ],
+      "venue": {
+        "kind": "publication",
+        "name": {
+          "en": "ISOM2026"
+        }
+      },
+      "dates": {
+        "published": "2026-10-25",
+        "eventStart": "2026-10-25",
+        "eventEnd": "2026-10-28"
+      },
+      "links": [
+        {
+          "url": "https://isom.jp/tech_pro_tu2026.pdf",
+          "label": "url"
+        }
+      ],
+      "bibliographic": {
+        "number": "Tu-E-17",
+        "startPage": "89",
+        "endPage": "90"
+      },
+      "location": {
+        "en": "Hamamatsu, Japan"
+      },
+      "description": {
+        "en": "We proposed a noise removal method using a variational autoencoder (VAE) for cloud-like noise contained in phase distributions measured by the transport of intensity equation (TIE) method. Simulations and optical experiments demonstrate the VAE's ability to effectively reduce noise while preserving objective phase details."
+      },
+      "review": true,
+      "invited": false,
+      "isInternational": true
+    },
+    "localMeta": {
+      "hasEmptyFields": false,
+      "notes": ""
+    },
+    "sync": {
+      "researchmap": {
+        "recordId": "55762549",
+        "userId": "R000104649",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "a95e945e93e47a0b1bb3787146bb440ac6a1756774068283e234b446496ba8f9"
+      }
+    }
+  },
+  {
+    "id": "pub-2026-numerical-simulations-of-optical-in-memory-computing-based-on-self-referential-holographic-deep-neural-networks",
+    "fields": {
+      "type": "published_papers",
+      "subtype": "international_conference_proceedings",
+      "title": {
+        "en": "Numerical simulations of optical in-memory computing based on self-referential holographic deep neural networks"
+      },
+      "contributors": [
+        {
+          "role": "author",
+          "name": {
+            "en": "Rio Tomioka"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "en": "Masanori Takabayashi"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "en": "Masatoshi Bunsen"
+          }
+        }
+      ],
+      "venue": {
+        "kind": "publication",
+        "name": {
+          "en": "ISOM2026"
+        }
+      },
+      "dates": {
+        "published": "2026-10-25",
+        "eventStart": "2026-10-25",
+        "eventEnd": "2026-10-28"
+      },
+      "links": [
+        {
+          "url": "https://isom.jp/tech_pro_tu2026.pdf",
+          "label": "url",
+          "isDownloadable": false
+        }
+      ],
+      "bibliographic": {
+        "number": "Tu-E-36",
+        "startPage": "127",
+        "endPage": "128"
+      },
+      "location": {
+        "en": "Hamamatsu, Japan"
+      },
+      "description": {
+        "en": "We propose an optical in-memory computing method based on a self-referential holographic deep neural network. Trained-weight information is incorporated into the recording-side pattern for hologram formation, enabling input-only readout during inference. Two-class image classification simulations show trial-dependent feasibility and suggest that training-pattern spatial-frequency components affect inference performance."
+      },
+      "review": true,
+      "invited": false,
+      "ownerRoles": [
+        "lead"
+      ],
+      "isInternational": true
+    },
+    "localMeta": {
+      "hasEmptyFields": false,
+      "notes": ""
+    },
+    "sync": {
+      "researchmap": {
+        "recordId": "55762548",
+        "userId": "R000104649",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "b452cd9937bc7847be4e7a6d084607768c0fd01d327d3b5ce014d867f63d4c98"
+      }
+    }
+  },
+  {
+    "id": "pub-2026-空間光変調に基づく光電融合深層ニューラルネットワークハードウェアに関する研究",
+    "fields": {
+      "type": "published_papers",
+      "subtype": "doctoral_thesis",
+      "title": {
+        "ja": "空間光変調に基づく光電融合深層ニューラルネットワークハードウェアに関する研究"
+      },
+      "contributors": [
+        {
+          "role": "author",
+          "name": {
+            "ja": "冨岡 莉生"
+          }
+        }
+      ],
+      "venue": {
+        "kind": "publication",
+        "name": {
+          "ja": "九州工業大学博士学位論文"
+        }
+      },
+      "dates": {
+        "published": "2026-03"
+      },
+      "identifiers": {
+        "doi": "10.18997/0002002379"
+      },
+      "links": [
+        {
+          "url": "https://doi.org/10.18997/0002002379",
+          "label": "doi",
+          "isDownloadable": true
+        }
+      ],
+      "review": false,
+      "invited": false,
+      "isInternational": false
+    },
+    "localMeta": {
+      "hasEmptyFields": false,
+      "notes": ""
+    },
+    "sync": {
+      "researchmap": {
+        "recordId": "53645540",
+        "userId": "R000104649",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "bd18a17a4cafc2342533fe8f362306af11d37343099a11705de608c916e1acc5"
+      }
+    }
+  },
+  {
+    "id": "pub-2026-空間光変調型光電融合深層ニューラルネットワークのためのc-spsaを用いたin-situ学習手法の検討",
+    "fields": {
+      "type": "misc",
+      "subtype": "technical_report",
+      "title": {
+        "ja": "空間光変調型光電融合深層ニューラルネットワークのためのc-SPSAを用いたin-situ学習手法の検討",
+        "en": "Investigation of c-SPSA Based In-situ Training for Spatial Domain Optoelectronic Deep Neural Networks"
+      },
+      "contributors": [
+        {
+          "role": "author",
+          "name": {
+            "ja": "橋口拓実",
+            "en": "Takumi Hashiguchi"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "ja": "冨岡莉生",
+            "en": "Rio Tomioka"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "ja": "髙林正典",
+            "en": "Masanori Takabayashi"
+          }
+        }
+      ],
+      "venue": {
+        "kind": "publication",
+        "name": {
+          "ja": "レーザー学会第609回研究会報告",
+          "en": "Reports on The 609th Topical Meeting of The Laser Society of Japan"
+        }
+      },
+      "dates": {
+        "published": "2026-07-06",
+        "eventStart": "2026-07-06",
+        "eventEnd": "2026-07-07"
+      },
+      "links": [
+        {
+          "url": "https://cir.nii.ac.jp/crid/1520309437278159360",
+          "label": "url"
+        }
+      ],
+      "bibliographic": {
+        "volume": "RTM26",
+        "number": "11-30",
+        "startPage": "31",
+        "endPage": "34"
+      },
+      "location": {
+        "ja": "大宮ソニック市民ホール 第4集会室（404室）, Saitama, Japan"
+      },
+      "description": {
+        "ja": "資料番号: RTM-26-15"
+      },
+      "review": false,
+      "invited": false,
+      "isInternational": false
+    },
+    "localMeta": {
+      "hasEmptyFields": false,
+      "notes": ""
+    },
+    "sync": {
+      "researchmap": {
+        "recordId": "55762547",
+        "userId": "R000104649",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "005add1ff87e113b280971c356077c10ade465702752e90e1a6fb3a2df65e50d"
+      }
+    }
+  },
+  {
+    "id": "pub-2026-自己参照型ホログラフィック深層ニューラルネットワークによる並列画像処理に用いる記録分布に関する検討",
+    "fields": {
+      "type": "misc",
+      "subtype": "technical_report",
+      "title": {
+        "ja": "自己参照型ホログラフィック深層ニューラルネットワークによる並列画像処理に用いる記録分布に関する検討",
+        "en": "Study on Writing Pattern for Parallel Image Processing Using Self-Referential Holographic Deep Neural Network"
+      },
+      "contributors": [
+        {
+          "role": "author",
+          "name": {
+            "ja": "坂井翔一",
+            "en": "Shoichi Sakai"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "ja": "冨岡莉生",
+            "en": "Rio Tomioka"
+          }
+        },
+        {
+          "role": "author",
+          "name": {
+            "ja": "髙林正典",
+            "en": "Masanori Takabayashi"
+          }
+        }
+      ],
+      "venue": {
+        "kind": "publication",
+        "name": {
+          "ja": "レーザー学会第609回研究会報告",
+          "en": "Reports on The 609th Topical Meeting of The Laser Society of Japan"
+        }
+      },
+      "dates": {
+        "published": "2026-07-06",
+        "eventStart": "2026-07-06",
+        "eventEnd": "2026-07-07"
+      },
+      "links": [
+        {
+          "url": "https://cir.nii.ac.jp/crid/1520027962301457408",
+          "label": "url"
+        }
+      ],
+      "bibliographic": {
+        "volume": "RTM26",
+        "number": "11-30",
+        "startPage": "16",
+        "endPage": "20"
+      },
+      "location": {
+        "ja": "大宮ソニック市民ホール 第4集会室（404室）, Saitama, Japan"
+      },
+      "description": {
+        "ja": "資料番号: RTM-26-13"
+      },
+      "review": false,
+      "invited": false,
+      "isInternational": false
+    },
+    "localMeta": {
+      "hasEmptyFields": false,
+      "notes": ""
+    },
+    "sync": {
+      "researchmap": {
+        "recordId": "55762546",
+        "userId": "R000104649",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "00cb5acdc399acef8ec7dc0335e6f2bcc36113910178d9968ffdab4d52dbfb58"
+      }
+    }
+  },
+  {
+    "id": "pub-2026-空間光変調に基づく光電融合深層ニューラルネットワークハードウェア",
+    "fields": {
+      "type": "misc",
+      "subtype": "technical_report",
+      "title": {
+        "ja": "空間光変調に基づく光電融合深層ニューラルネットワークハードウェア",
+        "en": "Optoelectronic Deep Neural Network Hardware Based on Spatial Light Modulation"
+      },
+      "contributors": [
+        {
+          "role": "author",
+          "name": {
+            "ja": "冨岡莉生",
+            "en": "Rio Tomioka"
+          }
+        }
+      ],
+      "venue": {
+        "kind": "publication",
+        "name": {
+          "ja": "レーザー学会第609回研究会報告",
+          "en": "Reports on The 609th Topical Meeting of The Laser Society of Japan"
+        }
+      },
+      "dates": {
+        "published": "2026-07-06",
+        "eventStart": "2026-07-06",
+        "eventEnd": "2026-07-07"
+      },
+      "links": [
+        {
+          "url": "https://cir.nii.ac.jp/crid/1520309437278177920",
+          "label": "url"
+        }
+      ],
+      "bibliographic": {
+        "volume": "RTM26",
+        "number": "11-30",
+        "startPage": "25",
+        "endPage": "30"
+      },
+      "location": {
+        "ja": "大宮ソニック市民ホール 第4集会室（404室）, Saitama, Japan"
+      },
+      "review": false,
+      "invited": true,
+      "ownerRoles": [
+        "lead"
+      ],
+      "isInternational": false
+    },
+    "localMeta": {
+      "hasEmptyFields": false,
+      "notes": ""
+    },
+    "sync": {
+      "researchmap": {
+        "recordId": "55762545",
+        "userId": "R000104649",
+        "lastImportedAt": "2026-12-28T09:51:27.149Z",
+        "lastPayloadHash": "36ea186ff9866d2d8df476ee06d5f039da2698541381251cef8bcfa6aef47357"
       }
     }
   }
