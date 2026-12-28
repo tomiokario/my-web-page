@@ -191,7 +191,7 @@ researchmap 上で更新した書誌情報を `publication_master.json` に安�
 - `name` / `japanese` / `webLink` / `others` も canonical `fields` 側から組み立てます
 - `hasEmptyFields` は master のみに保持し、`publications.json` には出しません
 
-表示ラベルへの変換は React 側で行います。
+表示ラベルへの変換は React 側で行います。新しい種類の業績を取り込んだときは、`src/utils/publicationLabels.ts` に日本語と英語の名前と並び順を足します。足りない種類があると `publicationCollections.test.ts` が失敗します。
 
 ## researchmap への出力
 

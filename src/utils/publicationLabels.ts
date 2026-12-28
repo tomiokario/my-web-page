@@ -3,6 +3,7 @@ import { Language } from "../types";
 export const PUBLICATION_TYPE_ORDER: string[] = [
   "published_papers/scientific_journal",
   "published_papers/international_conference_proceedings",
+  "published_papers/doctoral_thesis",
   "misc/introduction_scientific_journal",
   "misc/technical_report",
   "misc/summary_national_conference",
@@ -23,6 +24,10 @@ export const TYPE_LABELS: Record<string, Record<Language, string>> = {
   "published_papers/international_conference_proceedings": {
     ja: "研究論文 / 国際会議プロシーディングス",
     en: "Published Papers / International Conference Proceedings",
+  },
+  "published_papers/doctoral_thesis": {
+    ja: "研究論文 / 学位論文（博士）",
+    en: "Published Papers / Doctoral Thesis",
   },
   "misc/introduction_scientific_journal": {
     ja: "Misc / 学術誌紹介",
