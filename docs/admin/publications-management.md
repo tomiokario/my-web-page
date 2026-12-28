@@ -103,6 +103,8 @@ flowchart LR
 - `fields`
   - canonical schema の正本です
   - `type` / `subtype` / `title` / `contributors[]` / `venue` / `dates` / `identifiers` / `links` / `bibliographic` / `isInternational` などを保持します
+  - 頁は `bibliographic.startPage` / `endPage` に書きます。1 件ずつの PDF で配られ、通しの頁番号が無い予稿は、枚数を `bibliographic.pageCount`（整数）に書きます。researchmap には枚数の欄が無いので、`pageCount` は master に直接書き、researchmap からの取り込みでも上書きされません
+  - 公開ページでは、頁番号があれば「pp. 127–128」、枚数だけなら「2 pages」を会議名・誌名の横に表示します。`startPage` に講演番号（`8p-N205-01` など）が入っている業績には表示しません
 - `localMeta`
   - `hasEmptyFields`
   - `notes`

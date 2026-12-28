@@ -14,6 +14,7 @@ export interface PublicationItemViewModel {
   title: string;
   tags: string[];
   journal: string;
+  pages: string;
   dateLocation: {
     dateLabel: string;
     dateValue: string;
@@ -36,6 +37,7 @@ export function buildPublicationItemViewModel(
     title: language === "ja" && publication.japanese ? publication.japanese : publication.name,
     tags: buildPublicationTags(publication, language),
     journal: publication.journalConference || publication.journal || "",
+    pages: publication.pages || "",
     dateLocation: {
       dateLabel: language === "ja" ? "日付: " : "Date: ",
       dateValue: buildDateValue(publication),

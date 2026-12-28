@@ -19,6 +19,7 @@ export interface Publication {
   others: string;
   site: string;
   journalConference: string;
+  pages?: string;
   journal?: string; // テスト用に追加
   year?: number;
   startDate?: string;

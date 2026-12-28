@@ -311,7 +311,8 @@
         }
       ],
       "bibliographic": {
-        "number": "ITuPJ_01"
+        "number": "ITuPJ_01",
+        "pageCount": 2
       },
       "location": {
         "en": "Sapporo Convention Center, Sapporo, Hokkaido, Japan"
@@ -428,7 +429,8 @@
         }
       ],
       "bibliographic": {
-        "number": "2022-ASD-25-6"
+        "number": "2022-ASD-25-6",
+        "pageCount": 4
       },
       "review": false,
       "invited": false,
@@ -1430,7 +1432,8 @@
         }
       ],
       "bibliographic": {
-        "number": "ThP-40"
+        "number": "ThP-40",
+        "pageCount": 2
       },
       "description": {
         "en": "We have investigated the contribution of the training pattern at each layer to the overall result of an image recognition task in a self-referential holographic deep neural network (SR-HDNN)."
@@ -1498,7 +1501,8 @@
         }
       ],
       "bibliographic": {
-        "number": "ThP-39"
+        "number": "ThP-39",
+        "pageCount": 2
       },
       "location": {
         "en": "University of Arizona, Tucson, Arizona, USA"
@@ -1856,7 +1860,8 @@
         }
       ],
       "bibliographic": {
-        "number": "S5-2"
+        "number": "S5-2",
+        "pageCount": 2
       },
       "location": {
         "en": "Ala Moana Hotel, Honolulu, Hawaii, USA"

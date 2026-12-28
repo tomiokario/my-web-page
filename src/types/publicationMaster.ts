@@ -53,6 +53,8 @@ export interface PublicationBibliographic {
   number?: string;
   startPage?: string;
   endPage?: string;
+  /** 通しの頁番号が無い予稿の枚数。researchmap には欄が無く、Web サイトだけで使う */
+  pageCount?: number;
 }
 
 export interface PublicationMasterFields {

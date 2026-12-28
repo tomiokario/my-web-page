@@ -190,6 +190,35 @@ describe("convertPublications script", () => {
     ]);
   });
 
+  test.each([
+    ["頁番号の範囲", { startPage: "127", endPage: "128" }, "pp. 127–128"],
+    ["1 頁だけ", { startPage: "17", endPage: "17" }, "p. 17"],
+    ["終わりの頁が無い", { startPage: "17" }, "p. 17"],
+    ["枚数だけ", { number: "S5-2", pageCount: 2 }, "2 pages"],
+    ["枚数が 1", { pageCount: 1 }, "1 page"],
+    ["頁番号と枚数の両方", { startPage: "127", endPage: "128", pageCount: 2 }, "pp. 127–128"],
+    ["開始ページの欄に講演番号", { startPage: "8p-N205-01" }, undefined],
+    ["頁の情報なし", { number: "S5-2" }, undefined],
+  ])("writes pages for the web page: %s", (_label, bibliographic, expected) => {
+    const [record] = sampleMasterData;
+    const master = [{ ...record, fields: { ...record.fields, bibliographic } }];
+    fs.writeFileSync(masterJsonPath, JSON.stringify(master), "utf8");
+
+    convertPublications({ masterJsonFilePath: masterJsonPath, webJsonFilePath: webJsonPath });
+
+    expect(JSON.parse(fs.readFileSync(webJsonPath, "utf8"))[0].pages).toBe(expected);
+  });
+
+  test.each([0, 1.5, "2"])("rejects an invalid pageCount: %p", (pageCount) => {
+    const [record] = sampleMasterData;
+    const master = [{ ...record, fields: { ...record.fields, bibliographic: { pageCount } } }];
+    fs.writeFileSync(masterJsonPath, JSON.stringify(master), "utf8");
+
+    expect(() =>
+      convertPublications({ masterJsonFilePath: masterJsonPath, webJsonFilePath: webJsonPath })
+    ).toThrow("pageCount は 1 以上の整数である必要があります");
+  });
+
   test("fails when publication_master.json does not exist", () => {
     expect(() => {
       convertPublications({

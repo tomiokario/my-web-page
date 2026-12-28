@@ -74,6 +74,7 @@ export function normalizePublicationRecord(
     year: year || undefined,
     journalConference: readString(rawPublication, ["journalConference"]),
     journal: readOptionalString(rawPublication, ["journal"]),
+    pages: readOptionalString(rawPublication, ["pages"]),
     date,
     webLink: readString(rawPublication, ["webLink"]),
     doi: readString(rawPublication, ["doi"]),
