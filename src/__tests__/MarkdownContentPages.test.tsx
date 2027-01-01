@@ -88,6 +88,10 @@ describe("Markdown content pages", () => {
       "href",
       "https://kenkyusha-db.fukuoka-u.ac.jp/search/detail?systemId=71862344e410b395520e17560c007669&lang=ja"
     );
+
+    expect(
+      screen.getByRole("link", { name: "0009-0008-4257-6805" })
+    ).toHaveAttribute("href", "https://orcid.org/0009-0008-4257-6805");
   });
 
   test("renders English home content with affiliation links", async () => {
@@ -139,6 +143,10 @@ describe("Markdown content pages", () => {
       "href",
       "https://kenkyusha-db.fukuoka-u.ac.jp/search/detail?systemId=71862344e410b395520e17560c007669&lang=en"
     );
+
+    expect(
+      screen.getByRole("link", { name: "0009-0008-4257-6805" })
+    ).toHaveAttribute("href", "https://orcid.org/0009-0008-4257-6805");
   });
 
   test("renders Japanese profile content from the language-specific file", async () => {
